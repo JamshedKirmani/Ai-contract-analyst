@@ -1,0 +1,5 @@
+timestamp,query,retrieval_latency_ms,generation_latency_ms,total_latency_ms,num_sources_returned
+2026-07-26T14:01:26.915489+00:00,what does the termination clause says?,2053.3,49355.399999999994,51408.7,5
+2026-07-26T14:53:20.476622+00:00,summarize the payment terms,1200.0,4104.9,5304.9,5
+2026-07-26T14:55:27.483529+00:00,what else you know about it?,65.6,2505.9,2571.5,5
+2026-07-26T14:56:10.784907+00:00,what is mean by terms,66.1,1891.7,1957.8,5

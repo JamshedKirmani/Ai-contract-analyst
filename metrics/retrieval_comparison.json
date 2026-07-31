@@ -1,0 +1,14 @@
+{
+  "vector_only": {
+    "hit_rate_percent": 24.9,
+    "mrr": 0.135
+  },
+  "bm25_only": {
+    "hit_rate_percent": 27.1,
+    "mrr": 0.144
+  },
+  "hybrid_rrf": {
+    "hit_rate_percent": 28.2,
+    "mrr": 0.144
+  }
+}
